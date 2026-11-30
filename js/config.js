@@ -4,7 +4,7 @@
 window.RP_CONFIG = {
   apiUrl: ['localhost', '127.0.0.1'].includes(window.location.hostname)
     ? 'http://localhost:3000'
-    : 'https://api.rpmultimarcas.com.br',
+    : 'https://rp-api-production.up.railway.app',
 
   // Só números, com 55 + DDD. Ex.: '5542999998888'. Vazio: os botões de WhatsApp levam para a página de contato.
   whatsapp: '5511970388883',
